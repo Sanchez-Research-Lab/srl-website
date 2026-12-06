@@ -4,6 +4,7 @@
 }
 
 .research-divider {
+  scroll-margin-top: 45vh;
   margin: clamp(2rem, 4vw, 4rem) auto clamp(1.5rem, 3vw, 3rem);
   border: 0;
   border-top: 1px solid #000;
