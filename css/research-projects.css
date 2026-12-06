@@ -1,0 +1,97 @@
+.research-projects {
+  max-width: 76rem;
+  margin: 0 auto clamp(3rem, 7vw, 6rem);
+}
+
+.research-divider {
+  margin: clamp(2rem, 4vw, 4rem) auto clamp(1.5rem, 3vw, 3rem);
+  border: 0;
+  border-top: 1px solid #000;
+  opacity: 1;
+}
+
+.research-projects > h2 {
+  scroll-margin-top: clamp(9rem, 14vw, 12rem);
+  margin: 0 0 clamp(1.75rem, 4vw, 3rem);
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.research-project {
+  scroll-margin-top: 105px;
+}
+
+.research-project + .research-project {
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+}
+
+.project-copy h3 {
+  margin: 0 0 1rem;
+  font-size: clamp(1.85rem, 3vw, 2.75rem);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.project-copy p {
+  margin: 0 0 1rem;
+  font-size: clamp(1.125rem, 1.5vw, 1.375rem);
+  line-height: 1.55;
+}
+
+.project-visual {
+  margin: clamp(1.25rem, 3vw, 1.75rem) 0 0;
+}
+
+#voxylex-mg .project-visual {
+  max-width: 52rem;
+  margin-inline: auto;
+}
+
+.orosense-photo {
+  margin-inline: auto;
+  display: block;
+  width: min(100%, 32rem);
+  height: auto;
+}
+
+.voxylex-tabs {
+  gap: clamp(.8rem, 3vw, 1.75rem);
+  margin-bottom: .8rem;
+}
+
+.voxylex-tabs .nav-link {
+  padding: .45rem 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+
+.voxylex-tabs .nav-link.active {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .35em;
+}
+
+.voxylex-screens a {
+  display: block;
+}
+
+.voxylex-screens img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#vox-panel-enrollment img {
+  margin-inline: auto;
+  max-width: 100%;
+  width: auto;
+  max-height: 32rem;
+}
+
+.potential-viewer {
+  display: block;
+  width: 100%;
+  height: clamp(23rem, 48vw, 32rem);
+  border: 0;
+}

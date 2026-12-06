@@ -43,6 +43,7 @@
 
     <link rel="stylesheet" href="../css/site-header.css?v=20261113">
     <link rel="stylesheet" href="../css/site-headings.css?v=20261113">
+    <link rel="stylesheet" href="../css/research-projects.css">
 </head>
 
 <body class="site-centered-headings">
@@ -404,22 +405,66 @@
 
     <div class="production-area pb-60">
         <div class="container">
-            <div class="row">
-                <div class="col-12 d-flex justify-content-center">
-                    <div class="section-title w-100">
-                        <div class="short-title-wrapper text-center">
-                            <span class="short-title only-divider">OUR PRODUCTION</span>
+            <section class="research-projects" aria-labelledby="projects-title">
+                <hr class="research-divider">
+                <h2 id="projects-title">Our Research</h2>
+                <article id="conductivity-imaging" class="research-project">
+                    <div class="project-copy">
+                        <h3>Physics-informed neural networks for real-time conductivity imaging of the limbs using wearable bioimpedance</h3>
+                        <p>Bioimpedance sends a small current through electrodes on the skin and measures a voltage. That single number mixes every tissue between the electrodes: skin, fat, muscle and blood. Our goal is to separate them, turning wearable measurements into real-time 3D maps of tissue conductivity.</p>
+                        <p>As a first step, a physics-informed neural network learns the electric potential that the current creates inside the tissue, trained only on the laws of physics.</p>
+                    </div>
+                    <figure class="project-visual">
+                        <iframe class="potential-viewer" src="grid3d_run55_full_u_pred.html" title="Interactive 3D model of predicted electric potential" loading="lazy" sandbox="allow-scripts"></iframe>
+                        <figcaption class="mt-2">Predicted electric potential in volts. Drag to rotate the model or use the view buttons.</figcaption>
+                    </figure>
+                </article>
+
+                <article id="orosense" class="research-project">
+                    <div class="project-copy">
+                        <h3>Measuring tongue size with OroSense</h3>
+                        <p>Our lab developed OroSense, an iPhone app that uses the TrueDepth camera to capture the visible surface of the tongue in 3D and estimate its size.</p>
+                        <p>We designed a rotating arm that holds the iPhone at a set distance from the participant’s chin. An adjustable chin rest helps the participant stay still as the camera moves around them. Markings on the device let us return to the same distance and angle for each recording, so we can compare measurements taken at different times.</p>
+                    </div>
+                    <figure class="project-visual">
+                        <img class="orosense-photo" src="../images/research/orosense-device.jpg" width="1122" height="1402" loading="lazy" alt="The OroSense positioning device with an adjustable chin rest, rotating arm, and iPhone mount between two lights.">
+                    </figure>
+                </article>
+
+                <article id="voxylex-mg" class="research-project">
+                    <div class="project-copy">
+                        <h3>Voxylex MG: Clinical Monitoring and Research Platform</h3>
+                        <p>We developed Voxylex MG so physicians can follow speech therapy between visits. The desktop app brings together speech recordings from Voxylex AI, the patient’s at-home therapy app, and videos of tongue and mouth movements recorded with OroSense in the clinic.</p>
+                        <p>Physicians can see completed and missed sessions on one calendar, adjust therapy schedules, and record tongue range of motion and maximum mouth opening. Severus AI, the built-in assistant, answers questions about their patients’ progress.</p>
+                        <p>For research, physicians can submit studies to our lab for review and enroll participants using paper or electronic consent. Signed consent records stay on the clinic’s computer.</p>
+                    </div>
+                    <div class="project-visual">
+                        <div class="nav voxylex-tabs" role="tablist" aria-label="Voxylex MG screenshots">
+                            <button id="vox-tab-calendar" type="button" class="nav-link active" role="tab" data-bs-toggle="tab" data-bs-target="#vox-panel-calendar" aria-controls="vox-panel-calendar" aria-selected="true">Calendar</button>
+                            <button id="vox-tab-enrollment" type="button" class="nav-link" role="tab" data-bs-toggle="tab" data-bs-target="#vox-panel-enrollment" aria-controls="vox-panel-enrollment" aria-selected="false">Enrollment</button>
+                            <button id="vox-tab-assistant" type="button" class="nav-link" role="tab" data-bs-toggle="tab" data-bs-target="#vox-panel-assistant" aria-controls="vox-panel-assistant" aria-selected="false">Severus AI</button>
                         </div>
-                        <div class="main-content">
-                            <div class="sec-content w-100 text-center">
-                                <h2 class="title">
-                                    Our Research
-                                </h2>
+                        <div class="tab-content voxylex-screens">
+                            <div id="vox-panel-calendar" class="tab-pane active" role="tabpanel" aria-labelledby="vox-tab-calendar">
+                                <a href="../images/research/voxylex-calendar.png" aria-label="View the Calendar screenshot at full size">
+                                    <img src="../images/research/voxylex-calendar.png" loading="lazy" alt="Voxylex MG calendar showing scheduled, completed, and missed therapy sessions.">
+                                </a>
+                            </div>
+                            <div id="vox-panel-enrollment" class="tab-pane" role="tabpanel" aria-labelledby="vox-tab-enrollment">
+                                <a href="../images/research/voxylex-enrollment.png" aria-label="View the Enrollment screenshot at full size">
+                                    <img src="../images/research/voxylex-enrollment.png" loading="lazy" alt="Enrollment form with protocol language, research study, and approval fields.">
+                                </a>
+                            </div>
+                            <div id="vox-panel-assistant" class="tab-pane" role="tabpanel" aria-labelledby="vox-tab-assistant">
+                                <a href="../images/research/voxylex-assistant.png" aria-label="View the Severus AI screenshot at full size">
+                                    <img src="../images/research/voxylex-assistant.png" loading="lazy" alt="Severus AI offering to review adherence, tongue range of motion, or speech findings.">
+                                </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
+                </article>
+            </section>
+
             <div class="row gy-4 gy-xl-0">
                 <div class="col-xl-3 col-lg-6 col-sm-6">
                     <div class="flip-image-card">
