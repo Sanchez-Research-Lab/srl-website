@@ -34,13 +34,6 @@
   width: 100%;
 }
 
-@media (min-width: 1400px) {
-  .home-research .section-title .title {
-    font-size: clamp(3rem, 3.7vw, 4rem);
-    line-height: 1.2;
-  }
-}
-
 .site-centered-headings .section-title .sec-desc {
   text-align: center;
 }
